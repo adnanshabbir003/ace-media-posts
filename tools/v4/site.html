@@ -1,0 +1,163 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.bg{position:absolute;inset:0;background:#04060D}
+.blob{position:absolute;border-radius:50%;filter:blur(90px)}
+.browser{position:absolute;left:70px;top:560px;width:940px;height:1040px;border-radius:26px;background:#1A1F33;overflow:hidden;box-shadow:0 50px 120px rgba(0,0,0,.65);transform-origin:50% 40%}
+.bar{position:absolute;left:0;right:0;top:0;height:66px;background:#E9EAEF;display:flex;align-items:center;gap:12px;padding:0 24px}
+.bar i{width:18px;height:18px;border-radius:50%;display:block}
+.url{margin-left:24px;flex:1;height:40px;border-radius:20px;background:#fff;color:#555;font-family:Inter;font-size:22px;display:flex;align-items:center;padding:0 22px}
+.vp{position:absolute;left:0;right:0;top:66px;bottom:0;overflow:hidden}
+/* BEFORE */
+.old{position:absolute;inset:0;background:#FFFBD9 repeating-linear-gradient(45deg,rgba(0,0,0,.03) 0 10px,transparent 10px 20px);font-family:'Times New Roman',serif;color:#222}
+.old .mq{background:#D00;color:#FF0;font-weight:bold;font-size:25px;padding:10px;text-align:center;font-family:Arial}
+.old .nav{text-align:center;font-size:23px;padding:16px 14px;color:#00E;text-decoration:underline;font-family:Arial;word-spacing:4px}
+.old h1{text-align:center;font-size:66px;color:#8B0000;text-shadow:3px 3px 0 #FFB000;margin:16px 0 14px}
+.old .img{margin:0 auto;width:600px;height:260px;background:#cfcfcf;border:4px ridge #999;display:flex;align-items:center;justify-content:center;font-size:24px;color:#666}
+.old p{font-size:23px;line-height:1.32;padding:20px 36px 0;text-align:justify}
+.old .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:20px 20px 0}
+.old .btns span{font-family:Arial;font-weight:bold;font-size:24px;padding:14px 20px;border:3px outset #ccc;color:#fff}
+.old .ft{font-size:20px;text-align:center;padding:18px;color:#666;font-family:Arial}
+/* AFTER */
+.new{position:absolute;inset:0;background:#F5F1E8;color:#14213D;font-family:Inter}
+.new .nv{display:flex;align-items:center;justify-content:space-between;padding:28px 44px}
+.new .lg{font-family:Manrope;font-weight:800;font-size:30px;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}
+.new .lg i{width:26px;height:26px;border-radius:50%;background:#C8643B;display:block}
+.new .lk{display:flex;gap:30px;font-size:21px;font-weight:500;align-items:center}
+.new .cta-s{background:#14213D;color:#fff;padding:12px 22px;border-radius:999px;font-weight:600}
+.new .kk{position:absolute;left:44px;top:150px;font-size:18px;font-weight:700;letter-spacing:.16em;color:#C8643B}
+.new h2{position:absolute;left:44px;top:190px;width:520px;font-family:Manrope;font-weight:800;font-size:74px;letter-spacing:-.04em;line-height:1}
+.new h2 span{font-family:Serif;font-style:italic;font-weight:400;font-size:86px;color:#C8643B}
+.new .sb{position:absolute;left:44px;top:470px;width:480px;font-size:24px;line-height:1.4;color:#44506B}
+.new .cta{position:absolute;left:44px;top:580px;background:#14213D;color:#fff;font-family:Manrope;font-weight:800;font-size:28px;padding:24px 38px;border-radius:999px}
+.new .arch{position:absolute;right:44px;top:160px;width:320px;height:470px;border-radius:160px 160px 26px 26px;background:linear-gradient(170deg,#E9B48F,#C8643B 60%,#8C3F22);overflow:hidden}
+.new .arch:after{content:'';position:absolute;left:60px;top:120px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.18)}
+.new .fs{position:absolute;left:44px;right:44px;top:720px;display:flex;gap:18px}
+.new .fs div{flex:1;background:#fff;border-radius:22px;padding:24px;font-family:Manrope;font-weight:700;font-size:23px;box-shadow:0 8px 24px rgba(20,33,61,.08)}
+.new .fs div b{display:block;width:44px;height:44px;border-radius:12px;background:#F1DCCD;margin-bottom:14px}
+.co{position:absolute;border:6px solid #FF6B7D;border-radius:26px;box-shadow:0 0 30px rgba(255,107,125,.6)}
+.tag{position:absolute;font-family:Manrope;font-weight:800;font-size:38px;padding:14px 28px;border-radius:18px;white-space:nowrap;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.bad{background:#FF6B7D;color:#fff}.good{background:#22D3EE;color:#04060D}
+.phone{position:absolute;left:290px;top:600px;width:500px;height:1000px;border-radius:72px;background:#0B0F1E;border:12px solid #1C2440;overflow:hidden;box-shadow:0 60px 120px rgba(0,0,0,.6)}
+</style></head><body>
+<div class="grain"></div><div id="ov"></div>
+
+<!-- S1 hook -->
+<div class="sc" id="s1"><div class="bg"></div>
+ <div id="s1site" style="position:absolute;left:-60px;top:240px;width:1200px;height:1500px;filter:blur(6px) brightness(.45);transform:rotate(-4deg)"><div class="old" id="oldA"></div></div>
+ <div class="abs kick" id="s1k" style="left:90px;top:262px;color:#FF6B7D">Website teardown</div>
+ <div class="abs h" id="s1a" style="left:90px;top:330px;font-size:100px;transform-origin:left center"><span class="lbl">Your website has</span></div>
+ <div class="abs h" id="s1b" style="left:90px;top:478px;font-size:100px;transform-origin:left center"><span class="lbl" style="background:#FF6B7D;color:#fff">seconds</span></div>
+ <div class="abs h" id="s1c" style="left:90px;top:626px;font-size:100px;transform-origin:left center"><span class="lbl">to win a client.</span></div>
+ <svg class="abs" id="s1ring" style="left:390px;top:930px" width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="128" fill="rgba(4,6,13,.75)" stroke="#262E4D" stroke-width="16"/><circle id="s1arc" cx="150" cy="150" r="128" fill="none" stroke="#FF6B7D" stroke-width="16" stroke-linecap="round" transform="rotate(-90 150 150)" stroke-dasharray="804.2" stroke-dashoffset="0"/></svg>
+ <div class="abs h" id="s1n" style="left:390px;top:990px;width:300px;text-align:center;font-size:150px">3</div>
+ <div class="abs" id="s1s" style="left:90px;top:1300px;width:900px;font-family:Inter;font-weight:500;font-size:44px;color:#E6E9F5;text-align:center">Here's what's making them leave.</div>
+</div>
+
+<!-- S2 before -->
+<div class="sc" id="s2"><div class="bg"></div>
+ <div class="blob" style="width:900px;height:900px;background:#FF6B7D;opacity:.16;left:-300px;top:-200px"></div>
+ <div class="abs kick" id="s2k" style="left:90px;top:262px;color:#FF6B7D">Before</div>
+ <div class="abs h" id="s2t" style="left:90px;top:310px;font-size:84px;width:900px">A typical coach's site.</div>
+ <div class="abs" id="s2sub" style="left:92px;top:410px;font-family:Inter;font-size:34px;color:#9AA3C0">Concept · fictional brand</div>
+ <div class="browser" id="s2br"><div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><div class="url">yourbrand.com</div></div><div class="vp"><div class="old" id="oldB"></div></div></div>
+ <div class="co" id="c1" style="left:90px;top:676px;width:900px;height:70px"></div><div class="tag bad" id="t1" style="left:520px;top:600px">9 menu links</div>
+ <div class="co" id="c2" style="left:120px;top:752px;width:840px;height:96px"></div><div class="tag bad" id="t2" style="left:150px;top:850px">Says nothing about you</div>
+ <div class="co" id="c3" style="left:96px;top:1080px;width:888px;height:220px"></div><div class="tag bad" id="t3" style="left:500px;top:1030px">Wall of text</div>
+ <div class="co" id="c4" style="left:80px;top:1312px;width:920px;height:150px"></div><div class="tag bad" id="t4" style="left:230px;top:1470px">5 buttons. Zero direction.</div>
+</div>
+
+<!-- S3 reveal + after -->
+<div class="sc" id="s3"><div class="bg"></div>
+ <div class="blob" style="width:900px;height:900px;background:#22D3EE;opacity:.14;left:400px;top:-250px"></div>
+ <div class="abs kick" id="s3k" style="left:90px;top:262px;color:#22D3EE">After</div>
+ <div class="abs h" id="s3t" style="left:90px;top:310px;font-size:84px;width:920px">Same coach. <span class="it" style="font-size:100px;color:#8EA0FF">Clear</span> offer.</div>
+ <div class="browser" id="s3br"><div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><div class="url">yourbrand.com</div></div>
+  <div class="vp"><div class="old" id="oldC"></div>
+   <div class="new" id="newA"><div class="nv"><div class="lg"><i></i>Your Brand</div><div class="lk"><span>Programs</span><span>About</span><span class="cta-s">Book a call</span></div></div>
+    <div class="kk">1:1 COACHING FOR FOUNDERS</div><h2>Get unstuck in <span>90 days.</span></h2>
+    <div class="sb">A clear plan, weekly calls and someone in your corner.</div><div class="cta">Book a free call →</div><div class="arch"></div>
+    <div class="fs"><div><b></b>Weekly 1:1 calls</div><div><b></b>A 90-day plan</div><div><b></b>Voice-note support</div></div></div>
+  </div></div>
+ <div class="abs" id="s3div" style="top:560px;width:6px;height:1040px;background:#fff;box-shadow:0 0 30px #22D3EE"></div>
+ <div class="abs pill" id="s3h" style="top:1040px;width:84px;height:84px;background:#fff;color:#04060D;font-size:40px;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:Manrope">‹›</div>
+ <div class="tag good" id="g1" style="left:560px;top:690px">One clear promise</div>
+ <div class="tag good" id="g2" style="left:420px;top:1150px">One button</div>
+ <div class="tag good" id="g3" style="left:330px;top:1480px">Offer explained in 3 cards</div>
+</div>
+
+<!-- S4 mobile -->
+<div class="sc" id="s4"><div class="bg" style="background:#070B1C"></div>
+ <div class="blob" style="width:900px;height:900px;background:#3F5AFF;opacity:.3;left:100px;top:700px"></div>
+ <div class="abs kick" id="s4k" style="left:90px;top:262px;color:#8EA0FF">And on a phone</div>
+ <div class="abs h" id="s4t" style="left:90px;top:310px;font-size:92px;width:920px;line-height:1">New first <span class="it" style="font-size:112px;color:#8EA0FF">impression.</span></div>
+ <div class="phone" id="s4p"><div class="new" style="transform-origin:0 0" id="newM">
+   <div style="position:absolute;left:30px;right:30px;top:40px;display:flex;justify-content:space-between;align-items:center"><div class="lg" style="font-family:Manrope;font-weight:800;font-size:28px;display:flex;gap:10px;align-items:center"><i style="width:22px;height:22px;border-radius:50%;background:#C8643B;display:block"></i>Your Brand</div><div style="font-size:30px">☰</div></div>
+   <div style="position:absolute;left:30px;right:30px;top:120px;height:340px;border-radius:150px 150px 24px 24px;background:linear-gradient(170deg,#E9B48F,#C8643B 60%,#8C3F22)"></div>
+   <div style="position:absolute;left:30px;top:490px;font-size:16px;font-weight:700;letter-spacing:.16em;color:#C8643B">1:1 COACHING FOR FOUNDERS</div>
+   <div style="position:absolute;left:30px;top:520px;width:420px;font-family:Manrope;font-weight:800;font-size:60px;letter-spacing:-.04em;line-height:1">Get unstuck in <span style="font-family:Serif;font-style:italic;font-weight:400;font-size:70px;color:#C8643B">90 days.</span></div>
+   <div style="position:absolute;left:30px;top:680px;width:410px;font-size:22px;line-height:1.4;color:#44506B">A clear plan, weekly calls and someone in your corner.</div>
+   <div id="mcta" style="position:absolute;left:30px;right:30px;top:790px;height:84px;border-radius:999px;background:#14213D;color:#fff;font-family:Manrope;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center">Book a free call →</div>
+ </div></div>
+ <div class="tag good" id="m1" style="left:620px;top:1290px">Thumb-sized button</div>
+ <div class="abs" id="s4f" style="left:0;width:1080px;top:1610px;text-align:center;font-family:Inter;font-size:26px;color:#7C86A8">Concept redesign · fictional brand</div>
+</div>
+
+<!-- S5 end -->
+<div class="sc" id="s5"><div class="bg"></div>
+ <div class="blob" id="s5b" style="width:1100px;height:1100px;background:#3F5AFF;opacity:.4;left:-10px;top:420px"></div>
+ <img id="s5l" class="abs" src="logo.png" style="left:268px;top:460px;width:544px">
+ <div class="abs h" id="s5t" style="left:90px;top:700px;width:900px;font-size:104px;text-align:center">Websites that <span class="it" style="font-size:130px;color:#8EA0FF">book calls.</span></div>
+ <div class="abs pill" id="s5p" style="left:190px;top:1110px;width:700px;height:120px;background:#3F5AFF;color:#fff;font-family:Manrope;font-weight:800;font-size:46px;display:flex;align-items:center;justify-content:center">info@acemmagency.com</div>
+ <div class="abs kick" id="s5h" style="left:0;width:1080px;text-align:center;top:1280px;color:#A9B7FF">@acemmagency</div>
+</div>
+
+<script src="base.js"></script>
+<script>
+const OLD=`<div class="mq">★ NEW CLIENTS 10% OFF ★ CALL NOW ★ LIMITED TIME ★</div>
+<div class="nav">Home | About Me | Services | Blog | Gallery | Testimonials | FAQ | Links | Contact</div>
+<h1>Welcome To My Website!!</h1><div class="img">[ photo ]</div>
+<p>Hello and welcome!! I have been coaching for many years and I help people with lots of different things including life, career, relationships, mindset, business, health, goals and much more. Please read below to learn about all of my services and packages and prices and my story and how I got started and why I love what I do. I offer one on one sessions, group sessions, online sessions, phone sessions, workshops, e-books and courses. Feel free to browse around the website and click on any of the links above to find out more information about anything you want to know about.</p>
+<div class="btns"><span style="background:#C00">CLICK HERE</span><span style="background:#070">Learn More</span><span style="background:#00A">CONTACT ME</span><span style="background:#F80">Subscribe!!</span><span style="background:#808">Read My Blog</span></div>
+<div class="ft">Best viewed on desktop · Visitors: 000482 · © All rights reserved</div>`;
+['oldA','oldB','oldC'].forEach(i=>$(i).innerHTML=OLD);
+const SC=[{id:'s1',start:0,end:3},{id:'s2',start:3,end:7.5,tin:{type:'glitch',dur:.35}},{id:'s3',start:7.5,end:12,tin:{type:'circle',dur:.01}},{id:'s4',start:12,end:15.5,tin:{type:'push',dur:.45}},{id:'s5',start:15.5,end:19.5,tin:{type:'zoom',dur:.45}}];
+function draw_s1(t){
+ S('s1site',{transform:`rotate(-4deg) translateY(${-t*40}px) scale(${1+t*.03})`});
+ S('s1k',{opacity:1});slam($('s1a'),t,0,.16,1.08);slam($('s1b'),t,.25,.16,1.25);slam($('s1c'),t,.5,.16,1.08);
+ const r=cl(t/3);S('s1arc',{strokeDashoffset:(804.2*r)+''});$('s1arc').setAttribute('stroke-dashoffset',804.2*r);
+ const n=Math.max(1,Math.ceil(3-t-1e-6));$('s1n').textContent=n;const ph=t-(3-n);S('s1n',{transform:`scale(${1+.25*Math.max(0,1-ph*6)})`});
+ if(t>2.6){const f=Math.floor(t*30);S('s1b',{marginLeft:((rnd(f)-.5)*14)+'px'});}
+ pop($('s1s'),t,1.4,.3);
+}
+function place(){const ob=$('oldB');const sel=['.nav','h1','p','.btns'];sel.forEach((q,i)=>{const e=ob.querySelector(q);const x=70+e.offsetLeft-10,y=626+e.offsetTop-8,w=e.offsetWidth+20,h=e.offsetHeight+16;S('c'+(i+1),{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});
+ const tg=$('t'+(i+1));const tw=tg.offsetWidth;const ty=(i==3||i==1)?y+h+14:y-62;S(tg,{left:Math.min(1010-tw,Math.max(70,x+w-tw-20))+'px',top:ty+'px'});});}
+function callout(c,g,t,a){const k=eo(P(t,a,.25));S(c,{opacity:k,transform:`scale(${1.15-.15*k})`});pop($(g),t,a+.1,.25,30,.7);}
+function draw_s2(t){
+ place();
+ S('s2k',{opacity:1});pop($('s2t'),t,.05,.3);S('s2sub',{opacity:P(t,.4,.3)});
+ const k=eo(P(t,0,.4));S('s2br',{transform:`scale(${.94+.06*k})`});
+ callout('c1','t1',t,.9);callout('c2','t2',t,1.65);callout('c3','t3',t,2.4);callout('c4','t4',t,3.15);
+ if(t>3.7){const s=Math.sin((t-3.7)*40)*4*(1-P(t,3.7,.3));S('s2br',{marginLeft:s+'px'});}
+}
+function draw_s3(t){
+ S('s3k',{opacity:P(t,.9,.2)});pop($('s3t'),t,1.0,.3);
+ // slider reveal 0.2 -> 1.2
+ const k=eio(P(t,.2,1.0)),x=1010-940*k;
+ S('newA',{clipPath:`inset(0 0 0 ${x-70}px)`});
+ S('s3div',{left:(x-3)+'px',opacity:t<1.35?1:0});S('s3h',{left:(x-42)+'px',opacity:t<1.35?1:0});
+ const z=eio(P(t,3.3,1.2));S('s3br',{transform:`scale(${1+.04*z})`});
+ pop($('g1'),t,1.5,.25,30,.7);pop($('g2'),t,2.1,.25,30,.7);pop($('g3'),t,2.7,.25,30,.7);
+}
+function draw_s4(t){
+ S('s4k',{opacity:P(t,.3,.2)});pop($('s4t'),t,.4,.3);
+ const k=eo(P(t,.2,.5));S('s4p',{transform:`translateY(${(1-k)*300}px) rotate(${-3*(1-k)}deg)`,opacity:k});
+ S('newM',{transform:`translateY(${-60*eio(P(t,1.0,1.2))}px)`});
+ const tp=t>2.2&&t<2.35;S('mcta',{transform:`scale(${tp?.94:1})`,background:t>2.2?'#C8643B':'#14213D'});
+ pop($('m1'),t,1.6,.25,30,.7);S('s4f',{opacity:P(t,.8,.4)});
+}
+function draw_s5(t){
+ S('s5b',{transform:`scale(${1+.05*Math.sin(t*2)})`});
+ pop($('s5l'),t,.35,.35,40,.7);pop($('s5t'),t,.6,.35);
+ const k=P(t,1.2,.3);S('s5p',{opacity:Math.min(1,k*2),transform:`scale(${(.7+.3*eb(k))*(t>1.6?1+.045*Math.sin((t-1.6)*Math.PI*2):1)})`,boxShadow:`0 0 ${t>1.6?40+30*Math.sin((t-1.6)*Math.PI*2):0}px rgba(63,90,255,.8)`});
+ S('s5h',{opacity:P(t,1.6,.3)});
+}
+</script></body></html>

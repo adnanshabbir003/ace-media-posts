@@ -1,0 +1,15 @@
+@font-face{font-family:Manrope;src:url(file:///home/claude/build/fonts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Serif;font-style:italic;src:url(file:///home/claude/build/fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:Serif;font-style:normal;src:url(file:///home/claude/build/fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#04060D}
+body{font-family:Inter,sans-serif;color:#fff;position:relative}
+.sc{position:absolute;inset:0;overflow:hidden;display:none}
+.abs{position:absolute}
+.h{font-family:Manrope;font-weight:800;letter-spacing:-.035em;line-height:1.02}
+.it{font-family:Serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.grain{position:absolute;inset:0;background:url(grain.png);opacity:.55;pointer-events:none;z-index:50}
+#ov{position:absolute;inset:0;z-index:40;pointer-events:none}
+.lbl{display:inline-block;background:#fff;color:#04060D;padding:6px 26px 14px;border-radius:6px;white-space:nowrap}
+.kick{font-family:Inter;font-weight:700;font-size:30px;letter-spacing:.16em;text-transform:uppercase}
+.pill{border-radius:999px}
