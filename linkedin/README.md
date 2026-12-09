@@ -29,7 +29,7 @@ The same system applies to Instagram/Facebook covers and posts.
 Topic pillars: websites that book calls · premium positioning for coaches/consultants · mobile/UX mistakes · content and video that build trust · behind the scenes of building a site.
 
 ## Making slides
-`doc.html` (1080×1350): `setup(html, "1/7", isLast)`. Classes: `.tag`, `.n` (big number), `h1`, `h2`, `em` (serif accent), `p`, `.box` (check box), `.pill`. Fonts load from `../node_modules` (run `npm i @fontsource-variable/manrope @fontsource/instrument-serif` in the repo root) and `logo.png`. Render with Playwright at 1080×1350, then join PNGs into a PDF with Pillow.
+`doc.html` (1080×1350): `setup(html, "1/7", isLast)`. Classes: `.tag`, `.n` (big number), `h1`, `h2`, `em` (gradient accent), `.hl`, `.bl`, `.ul`, `p`, `.box` (check box), `.pill`. Fonts load from `../node_modules` (run `npm i @fontsource-variable/manrope @fontsource/instrument-serif` in the repo root) and `logo.png`. Render with Playwright at 1080×1350, then join PNGs into a PDF with Pillow.
 
 ## Buffer
 - LinkedIn page channel: 6b19d6f25ead0a865d75d4f1 (org 6b148c5d7d7cb37f1b38753b)
