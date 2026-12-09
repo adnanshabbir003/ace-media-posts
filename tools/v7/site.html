@@ -1,0 +1,102 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+@font-face{font-family:Manrope;src:url(file:///home/claude/build/fonts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Serif;font-style:italic;src:url(file:///home/claude/build/fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:Serif;font-style:normal;src:url(file:///home/claude/build/fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#0E0B08;overflow:hidden;height:100vh}
+body{font-family:Manrope;color:#F2E9DA;-webkit-font-smoothing:antialiased}
+#pg{position:absolute;left:0;top:0;width:100%}
+.serif{font-family:Serif;font-weight:400;letter-spacing:-.01em}.it{font-family:Serif;font-style:italic}
+.gold{color:#D9B26F}
+nav{position:fixed;z-index:9;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:26px 56px;font-size:14px}
+.lg{display:flex;align-items:center;gap:12px;font-family:Serif;font-size:30px}
+.lg svg{width:26px;height:26px}
+.nl{display:flex;gap:38px;opacity:.88;font-weight:500}
+.res{background:linear-gradient(180deg,#E3C07F,#C79A52);color:#1A120A;padding:13px 24px;border-radius:999px;font-weight:700}
+.hero{position:relative;height:100vh;overflow:hidden}
+.hero .img{position:absolute;inset:0;background:url(r1.jpg) center/cover;transform-origin:65% 50%}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,11,8,.92) 0%,rgba(14,11,8,.55) 38%,rgba(14,11,8,0) 70%),linear-gradient(0deg,rgba(14,11,8,.85),rgba(14,11,8,0) 30%)}
+.hc{position:absolute;z-index:2;left:56px;top:250px;width:620px}
+.k{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:#D9B26F}
+h1{font-size:108px;line-height:.95;margin-top:22px}
+.ln{display:block;overflow:hidden}.ln>span{display:inline-block}
+.sub{font-size:19px;line-height:1.6;color:#D6CBB8;margin-top:26px;width:470px}
+.bts{display:flex;gap:16px;margin-top:38px}
+.b1{background:linear-gradient(180deg,#E3C07F,#C79A52);color:#1A120A;padding:18px 30px;border-radius:999px;font-weight:700;font-size:16px}
+.b2{border:1px solid rgba(242,233,218,.6);padding:18px 30px;border-radius:999px;font-weight:600;font-size:16px}
+.glint{position:absolute;z-index:1;width:4px;height:4px;border-radius:50%;background:#FFD891;box-shadow:0 0 10px 3px rgba(255,200,110,.7)}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2C241A;border-bottom:1px solid #2C241A}
+.feat div{padding:46px 40px;text-align:center;border-right:1px solid #2C241A;font-size:15px;color:#CDBFA8;letter-spacing:.04em}
+.feat div:last-child{border-right:0}
+.feat svg{width:40px;height:40px;display:block;margin:0 auto 16px;stroke:#D9B26F;fill:none;stroke-width:1.4}
+.craft{position:relative;padding:130px 0 120px;text-align:center;overflow:hidden}
+.craft h2{font-size:96px;line-height:1}
+.craft p{font-size:18px;color:#B9AC96;margin:22px auto 0;width:560px;line-height:1.6}
+.wave{position:absolute;left:0;top:200px;width:100%;height:240px}
+.car{display:flex;gap:28px;justify-content:center;margin-top:90px}
+.card{width:360px;border-radius:18px;overflow:hidden;background:#17120C;border:1px solid #2C241A;text-align:left}
+.card .im{height:300px;background-size:cover;background-position:center}
+.card .tx{padding:24px 26px}
+.card b{display:block;font-family:Serif;font-weight:400;font-size:30px}
+.card span{font-size:14px;color:#A99B84}
+.card i{float:right;font-style:normal;color:#D9B26F;font-family:Serif;font-size:26px}
+.cta{position:relative;height:620px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.cta .img{position:absolute;inset:-60px 0;background:url(r1.jpg) center 70%/cover;filter:brightness(.45)}
+.cta .in{position:relative}
+.cta h2{font-size:84px;line-height:1}
+.rv{opacity:0}
+@media (max-width:500px){
+ nav{padding:20px 20px}.nl{display:none}.lg{font-size:24px}.res{padding:10px 16px;font-size:12px}
+ .hero .sh{background:linear-gradient(0deg,rgba(14,11,8,.95) 15%,rgba(14,11,8,.3) 60%,rgba(14,11,8,.2) 100%)}
+ .hc{left:22px;right:22px;top:auto;bottom:60px;width:auto;position:absolute}
+ h1{font-size:62px}.sub{width:auto;font-size:16px}.bts{gap:10px}.b1,.b2{padding:15px 22px;font-size:14px}
+ .hero .img{background-position:62% center}
+ .feat{grid-template-columns:1fr 1fr}.feat div{padding:30px 14px;border-bottom:1px solid #2C241A}
+ .craft{padding:80px 20px}.craft h2{font-size:56px}.craft p{width:auto;font-size:16px}.wave{top:120px}
+ .car{flex-direction:column;align-items:center;margin-top:50px}.card{width:100%}
+ .cta{height:520px;padding:0 20px}.cta h2{font-size:50px}
+}
+</style></head><body>
+<nav><div class="lg"><svg viewBox="0 0 26 26" fill="none" stroke="#D9B26F" stroke-width="1.4"><path d="M13 3c-4 5-4 15 0 20M13 3c4 5 4 15 0 20M6 9c4 1 10 1 14 0"/></svg>Oliva</div><div class="nl"><span>Menu</span><span>About</span><span>Gallery</span><span>Private dining</span></div><div class="res">Reserve a table</div></nav>
+<div id="pg">
+<section class="hero"><div class="img" id="hi"></div><div class="sh"></div><div id="gl"></div>
+ <div class="hc"><div class="k rv" id="k1">Cucina italiana · since day one</div>
+  <h1 class="serif"><span class="ln"><span id="l1">Fire, olive oil</span></span><span class="ln"><span id="l2">&amp; <span class="it gold">time.</span></span></span></h1>
+  <div class="sub rv" id="s1">Seasonal Italian tasting menus, hand-made pasta and natural wines, served by candlelight.</div>
+  <div class="bts rv" id="b1"><span class="b1">View the menu →</span><span class="b2">Book a table</span></div></div></section>
+<div class="feat">
+ <div class="rv"><svg viewBox="0 0 40 40"><path d="M8 30c6-2 18-2 24 0M10 26c4-10 16-10 20 0M20 8v6"/></svg>Hand-made pasta</div>
+ <div class="rv"><svg viewBox="0 0 40 40"><path d="M20 6c-6 8 4 10-2 18 8-2 10-8 6-14M10 34h20"/></svg>Wood-fired kitchen</div>
+ <div class="rv"><svg viewBox="0 0 40 40"><path d="M14 6h12l-1 10a5 5 0 0 1-10 0zM20 21v12M14 34h12"/></svg>Natural wines</div>
+ <div class="rv"><svg viewBox="0 0 40 40"><path d="M6 30h28M10 30V18h20v12M20 10v8M16 10h8"/></svg>Private dining</div></div>
+<section class="craft"><svg class="wave" viewBox="0 0 1440 240" preserveAspectRatio="none"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#D9B26F" stop-opacity="0"/><stop offset=".5" stop-color="#F4D28E"/><stop offset="1" stop-color="#D9B26F" stop-opacity="0"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <path id="w1" d="M0 150 C 240 40, 480 230, 720 130 S 1200 40, 1440 140" stroke="url(#gg)" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+  <path id="w2" d="M0 170 C 260 90, 500 250, 760 150 S 1220 80, 1440 170" stroke="url(#gg)" stroke-width="1.2" fill="none" opacity=".6"/></svg>
+ <h2 class="serif rv">Crafted with <span class="it gold">passion</span></h2><p class="rv">Every plate starts at dawn with the market, the fire and a few very good ingredients.</p>
+ <div class="car" id="car">
+  <div class="card rv"><div class="im" style="background-image:url(r2.jpg)"></div><div class="tx"><i>01</i><b>Tagliatelle al tartufo</b><span>Black truffle · aged parmigiano</span></div></div>
+  <div class="card rv"><div class="im" style="background-image:url(r3.jpg)"></div><div class="tx"><i>02</i><b>Branzino al forno</b><span>Wood-fired · lemon · capers</span></div></div>
+  <div class="card rv"><div class="im" style="background-image:url(r4.jpg)"></div><div class="tx"><i>03</i><b>Tiramisù della casa</b><span>Espresso · mascarpone · cocoa</span></div></div></div></section>
+<section class="cta"><div class="img" id="ci"></div><div class="in"><div class="k rv">Tonight</div><h2 class="serif rv" style="margin-top:18px">Your table is <span class="it gold">waiting.</span></h2><div class="bts rv" style="justify-content:center"><span class="b1">Reserve a table →</span></div></div></section>
+</div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3);const pg=document.getElementById('pg');
+const gl=document.getElementById('gl');const G=[];for(let i=0;i<26;i++){const d=document.createElement('div');d.className='glint';gl.append(d);G.push({x:Math.random(),y:.2+Math.random()*.7,s:.3+Math.random(),p:Math.random()*6});}
+['w1','w2'].forEach(id=>{const p=document.getElementById(id);const L=p.getTotalLength();p.style.strokeDasharray=L;p.dataset.L=L;});
+window.maxScroll=()=>pg.offsetHeight-innerHeight;
+function topOf(el){let t=0,e=el;while(e&&e!==pg){t+=e.offsetTop;e=e.offsetParent;}return t;}
+window.render=function(t,y){
+ pg.style.transform=`translateY(${-y}px)`;
+ const nv=document.querySelector('nav');const nk=Math.min(1,y/80);nv.style.background=`rgba(14,11,8,${.85*nk})`;nv.style.backdropFilter=`blur(${14*nk}px)`;
+ document.getElementById('hi').style.transform=`scale(${1.14-.12*eo(cl(t/3.5))}) translateY(${y*.3}px)`;
+ G.forEach((g,i)=>{const el=gl.children[i];el.style.left=(g.x*100)+'%';el.style.top=((g.y-((t*.02*g.s)%1)+1)%1*100)+'%';el.style.opacity=(.3+.7*Math.abs(Math.sin(t*1.5+g.p)))*cl(t/.6);el.style.transform=`scale(${g.s})`;});
+ [['l1',.05],['l2',.17]].forEach(([id,a])=>{document.getElementById(id).style.transform=`translateY(${(1-eo(cl((t-a)/.55)))*110}%)`;});
+ const vh=innerHeight;
+ document.querySelectorAll('.rv').forEach(el=>{const hero=el.closest('.hero');const k=hero?eo(cl((t-.35-(el.id=='b1'?.15:0))/.5)):eo(cl((y+vh-topOf(el)-40)/260));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*36}px)`;});
+ const cr=document.querySelector('.craft');const wk=cl((y+vh-topOf(cr)-150)/500);
+ ['w1','w2'].forEach((id,i)=>{const p=document.getElementById(id);p.style.strokeDashoffset=p.dataset.L*(1-eo(cl(wk*1.2-i*.15)));});
+ document.getElementById('car').style.transform=`translateX(${(1-eo(wk))*120}px)`;
+ const ci=document.getElementById('ci');ci.style.transform=`translateY(${(y+vh/2-topOf(ci.parentElement))*-.12}px)`;
+};
+render(0,0);
+</script></body></html>
