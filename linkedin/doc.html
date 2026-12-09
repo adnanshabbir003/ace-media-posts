@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Manrope;src:url(../node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Serif;font-style:italic;src:url(../node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#04060D;font-family:Manrope;color:#fff;position:relative}
+.glow{position:absolute;border-radius:50%;filter:blur(120px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(142,160,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(142,160,255,.06) 1px,transparent 1px);background-size:60px 60px}
+.top{position:absolute;left:90px;right:90px;top:80px;display:flex;justify-content:space-between;align-items:center;font-size:24px;color:#8EA0FF;font-weight:700}
+.top img{height:40px}
+.wrap{position:absolute;left:90px;right:90px;top:250px}
+.tag{display:inline-block;padding:12px 26px;border-radius:999px;background:#3F5AFF;font-size:26px;font-weight:800}
+.n{font-size:150px;font-weight:800;color:#3F5AFF;letter-spacing:-.05em;line-height:1}
+h1{margin-top:30px;font-size:92px;font-weight:800;letter-spacing:-.045em;line-height:1}
+h2{margin-top:20px;font-size:68px;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+em{font-family:Serif;font-weight:400;color:#8EA0FF;letter-spacing:-.01em}
+p{margin-top:34px;font-size:36px;line-height:1.4;color:#C9D0F0;font-weight:500}
+.box{margin-top:44px;padding:30px 36px;border-radius:24px;background:rgba(63,90,255,.12);border:2px solid rgba(142,160,255,.3);font-size:31px;line-height:1.4;color:#E6EAFF}
+.box b{color:#8EA0FF}
+.bot{position:absolute;left:90px;right:90px;bottom:80px;display:flex;justify-content:space-between;font-size:26px;color:#6D77A0;font-weight:600}
+.pill{display:inline-block;margin-top:44px;padding:22px 40px;border-radius:999px;background:#fff;color:#04060D;font-size:34px;font-weight:800}
+</style></head><body>
+<div class="glow" style="width:800px;height:800px;background:#3F5AFF;opacity:.35;left:-300px;top:-250px"></div>
+<div class="glow" style="width:600px;height:600px;background:#6B3FD8;opacity:.25;right:-250px;bottom:-200px"></div>
+<div class="grid"></div>
+<div class="top"><img src="logo.png"><span id="pg"></span></div>
+<div class="wrap" id="c"></div>
+<div class="bot"><span>Ace Media · Websites for coaches & consultants</span><span id="sw">Swipe →</span></div>
+<script>
+window.setup=function(html,pg,last){document.getElementById('c').innerHTML=html;document.getElementById('pg').textContent=pg;if(last)document.getElementById('sw').textContent='acemmagency.com'}
+</script></body></html>
