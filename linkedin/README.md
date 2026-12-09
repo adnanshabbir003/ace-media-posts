@@ -1,9 +1,9 @@
 # Ace Media — LinkedIn playbook
 
 ## Strategy (decided Dec 10 2026)
-- **The company page is the credibility hub, not the reach engine.** In 2026 organic company-page posts get only a few percent of feed space; personal profiles get most of it. So:
-  - Page: 3 posts a week (Tue/Wed/Thu, 6:00 PM PKT = 8 AM US Eastern / 1 PM UK), scheduled through Buffer after the owner approves.
-  - Adnan's personal profile: 2 founder posts a week (text he pastes) + he reshares every page post with one line of his own, and comments on 10 posts by coaches/consultants a day. This is where most reach and leads will come from.
+- **Company page only.** The owner decided (Dec 10) that we work only on the Ace Media page, never his personal profile.
+  - 3 posts a week (Tue/Wed/Thu, 6:00 PM PKT = 8 AM US Eastern / 1 PM UK), scheduled through Buffer after the owner approves.
+  - Page organic reach is lower than personal profiles in 2026, so every post must earn saves and comments: PDF carousels, real before/after work, strong opinions, and fast replies to every comment.
 - **Lead engine:** every post ends with a comment CTA: comment "AUDIT" → we send a free 5-point homepage review (written, with screenshots). Reply to every comment within the first hour, then move the conversation to DMs and offer a call (https://calendly.com/adnanshabbir003, link only in DMs/comments, never in the post body).
 - **Formats that work best now:** PDF document carousels (highest saves and dwell time), short native video with captions, one-line bold graphics with a story/opinion caption. Never text-only for the page. No engagement bait, no pods.
 - **Do not copy-paste Instagram/Facebook.** Reuse the visuals (reels as native video, carousel designs as PDF documents) but write NEW captions: business lessons, fewer emojis, 3 hashtags max, CTA "comment AUDIT" not "link in bio"/"DM us".
