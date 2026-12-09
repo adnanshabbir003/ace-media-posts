@@ -2,18 +2,29 @@
 
 ## Strategy (decided Dec 10 2026)
 - **Company page only.** The owner decided (Dec 10) that we work only on the Ace Media page, never his personal profile.
-  - 3 posts a week (Tue/Wed/Thu, 6:00 PM PKT = 8 AM US Eastern / 1 PM UK), scheduled through Buffer after the owner approves.
+  - 5 posts a week, Monday to Friday, 6:00 PM PKT (8 AM US Eastern / 1 PM UK), weekends off. Scheduled through Buffer after the owner approves.
   - Page organic reach is lower than personal profiles in 2026, so every post must earn saves and comments: PDF carousels, real before/after work, strong opinions, and fast replies to every comment.
 - **Lead engine:** every post ends with a comment CTA: comment "AUDIT" → we send a free 5-point homepage review (written, with screenshots). Reply to every comment within the first hour, then move the conversation to DMs and offer a call (https://calendly.com/adnanshabbir003, link only in DMs/comments, never in the post body).
 - **Formats that work best now:** PDF document carousels (highest saves and dwell time), short native video with captions, one-line bold graphics with a story/opinion caption. Never text-only for the page. No engagement bait, no pods.
 - **Do not copy-paste Instagram/Facebook.** Reuse the visuals (reels as native video, carousel designs as PDF documents) but write NEW captions: business lessons, fewer emojis, 3 hashtags max, CTA "comment AUDIT" not "link in bio"/"DM us".
 
-## Weekly mix
+## Weekly mix (owner approved Dec 10: 5 a week)
 | Day | Format | Purpose |
 |---|---|---|
-| Tue | PDF document carousel (6–8 slides, 1080×1350) | Teach a framework/checklist → saves + AUDIT comments |
-| Wed | Native video (latest reel, new caption) | Show the work (before/after) |
-| Thu | Bold-line graphic + opinion/story caption | Spark discussion, ends with a real question |
+| Mon | PDF document carousel (6–9 slides, 1080×1350) | Teach a framework/checklist → saves + AUDIT comments |
+| Tue | Native video (a reel, new caption) | Show the work (before/after) |
+| Wed | Bold-line graphic + opinion caption | Spark discussion, ends with a real question |
+| Thu | PDF document carousel (different topic) | Second teaching post |
+| Fri | Native video or work showcase | End the week on the work |
+Why 5: a LinkedIn post keeps getting shown for 1–2 days, so more than 1 a day makes our own posts compete; weekends have little business traffic; fewer than 5 is too quiet to build presence fast. Max 10 scheduled per channel on Buffer's free plan.
+
+## Accent text style (owner's choice Dec 10; no serif italic anywhere)
+Mix these, each with its own job, max two per slide:
+- `em` gradient blue→cyan (#6B86FF→#22D3EE; on light backgrounds #3F5AFF→#0EA5E9): the key word of a headline
+- `.hl` blue highlight box (#3F5AFF, white text): short labels and CTAs ("AUDIT", "Stock photos")
+- `.bl` solid blue (#5B78FF): numbers and scores
+- `.ul` blue underline: the "bad" word in before/after lines ("cheap", "dated", "brochure")
+The same system applies to Instagram/Facebook covers and posts.
 
 Topic pillars: websites that book calls · premium positioning for coaches/consultants · mobile/UX mistakes · content and video that build trust · behind the scenes of building a site.
 
