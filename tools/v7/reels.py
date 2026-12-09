@@ -46,11 +46,11 @@ def make(cfg):
         return cache[i]
     def comp_before(t):
         f = put_screen(scene, quad, alpha, cfg['before_view'](before, t))
-        f = camera(f, t, [0.0], base=cfg['base'], cy=cfg['cy'])
+        f = camera(f, t, [0.0], base=cfg['base'] + 0.05 * ease(t / D), cy=cfg['cy'])
         return over(f, hook)
     def comp_after(t):
         f = put_screen(scene, quad, alpha, after_img(t))
-        f = camera(f, t, punches, base=cfg['base'] + cfg.get('push', 0) * ease((t - D) / 4.0), cy=cfg['cy'])
+        f = camera(f, t, punches, base=cfg['base'] + 0.05 + cfg.get('push', 0) * ease((t - D) / 4.0), cy=cfg['cy'])
         k = min(1, max(0, (t - D) / 0.35))
         return over(f, pop_layer(me.copy(), ease(k) if k < 1 else 1, me_cy) if k < 1 else me)
     def frame(t):
@@ -74,25 +74,25 @@ import glob
 NOPOP = cv2.imread('before_mobile_nopop.png') if __import__('os').path.exists('before_mobile_nopop.png') else None
 def laptop_cfg():
     def view(img, t):
-        VH = 900; y = int(170 * ease(t / 2.0)); v = img[y:y + VH]
+        VH = 900; y = int((img.shape[0] - VH) * ease((t - 0.6) / 4.2)); v = img[y:y + VH]
         return v
     return dict(scene='/home/claude/build/v5/scene-laptop.png', before='before_desktop.png', frames=sorted(glob.glob('frames_desktop/*.jpg')),
-                drop=2.2, beat=60 / 99.4, out=2.2 + 9.5, base=1.2, push=0.07, cy=1215, before_view=view,
+                drop=5.0, beat=60 / 99.4, out=5.0 + 9.5, base=1.2, push=0.07, cy=1215, before_view=view,
                 hook=['Client: "make my restaurant', 'website look expensive"'], me=['Me:'], me_size=190, me_y=270,
-                audio='/home/claude/build/music/solarflex-phonk-577924.mp3', a_start=8.8 - 2.2, out_file='w1-reel-website-glowup.mp4')
+                audio='/home/claude/build/music/solarflex-phonk-577924.mp3', a_start=8.8 - 5.0, out_file='w1-reel-website-glowup.mp4')
 
 def phone_cfg():
     def view(img, t):
         # struggling pinch-zoom on a desktop-only site
-        src = img if t >= 0.9 else NOPOP
+        src = img if t >= 2.2 else NOPOP
         out = cv2.resize(src, (780, 1688))
-        if 0.9 <= t < 1.2:   # popup slams in with a shake
-            dx = int(12 * math.sin((t - 0.9) * 90) * (1 - (t - 0.9) / 0.3)); out = np.roll(out, dx, axis=1)
+        if 2.2 <= t < 2.5:   # popup slams in with a shake
+            dx = int(12 * math.sin((t - 2.2) * 90) * (1 - (t - 2.2) / 0.3)); out = np.roll(out, dx, axis=1)
         return out
     return dict(scene='/home/claude/build/v5/scene-phone.png', before='before_mobile.png', frames=sorted(glob.glob('frames_mobile/*.jpg')),
-                drop=2.4, beat=60 / 112.3, out=2.4 + 9.0, base=1.12, push=0.08, cy=1000, before_view=view,
+                drop=5.0, beat=60 / 112.3, out=5.0 + 9.0, base=1.12, push=0.08, cy=1000, before_view=view,
                 hook=['POV: a hungry guest opens', 'your website on their phone'], me=['What they', 'should see:'], me_size=86, me_y=205,
-                audio='/home/claude/build/music/icedavidbeats-slowed-reverb-trap-beat-dark-atmospheric-amp-deep-hip-hop-646106.mp3', a_start=17.03 - 2.4,
+                audio='/home/claude/build/music/icedavidbeats-slowed-reverb-trap-beat-dark-atmospheric-amp-deep-hip-hop-646106.mp3', a_start=17.03 - 5.0,
                 out_file='w1-reel-mobile-glowup.mp4')
 
 if __name__ == '__main__':
