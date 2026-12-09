@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Manrope;src:url(file:///home/claude/build/fonts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Serif;font-style:italic;src:url(file:///home/claude/build/fonts/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:600px;height:1300px;overflow:hidden;font-family:Manrope;color:#fff;background:#000}
+.c{position:absolute;inset:0;display:none;padding:150px 48px 60px}
+.bar{position:absolute;top:70px;left:24px;right:24px;display:flex;gap:6px}
+.bar i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.35)}
+.bar i.on{background:#fff}
+.k{font-size:24px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.big{font-weight:800;letter-spacing:-.045em;line-height:.95}
+.it{font-family:Serif;font-style:italic;font-weight:400}
+.foot{position:absolute;bottom:60px;left:48px;right:48px;display:flex;justify-content:space-between;font-size:22px;font-weight:600;opacity:.85}
+/* boring promo post */
+#p0{background:#f2f2f2;color:#111;padding:0}
+#p0 .ig{height:110px;display:flex;align-items:center;gap:16px;padding:0 24px;font-weight:700;font-size:26px;border-bottom:1px solid #ddd;margin-top:60px}
+#p0 .ig i{width:58px;height:58px;border-radius:50%;background:#bbb;display:block}
+#p0 .fl{margin:0;height:600px;background:linear-gradient(135deg,#ff2d55,#ffcc00);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Impact,Arial Black,sans-serif;color:#fff}
+#p0 .fl b{font-size:78px;line-height:1;text-shadow:4px 4px 0 #c00}
+#p0 .fl span{font-size:44px;margin-top:22px;background:#111;padding:8px 22px}
+#p0 .cap{padding:24px;font-size:26px;line-height:1.4}
+#p0 .meta{padding:0 24px;color:#888;font-size:22px}
+</style></head><body>
+<div class="c" id="p0"><div class="ig"><i></i>yourcoachingbiz</div><div class="fl"><b>NEW<br>COACHING<br>PACKAGES!!</b><span>20% OFF 🔥</span></div>
+<div class="cap"><b>yourcoachingbiz</b> Limited spots!! DM us now for more info 📩📩</div><div class="meta">3 likes · 0 comments</div></div>
+
+<div class="c" id="p1" style="background:radial-gradient(circle at 20% 20%,#FF5C8A,#7A2BFF 55%,#1A0B3D)"><div class="bar"></div>
+ <div class="k">Summit · 2026</div><div class="big" style="font-size:118px;margin-top:180px">Your<br>2026,<br><span class="it" style="font-size:150px">wrapped.</span></div><div class="foot"><span>Made for you 🎁</span><span>Tap →</span></div></div>
+<div class="c" id="p2" style="background:linear-gradient(160deg,#22D3EE,#3F5AFF)"><div class="bar"></div>
+ <div class="k">You showed up</div><div class="big" style="font-size:330px;margin-top:120px">24</div><div class="big" style="font-size:64px">coaching sessions.</div><div style="font-size:30px;margin-top:30px;opacity:.9;font-weight:600">That is real commitment.</div></div>
+<div class="c" id="p3" style="background:linear-gradient(160deg,#FFB547,#FF5A36)"><div class="bar"></div>
+ <div class="k">Your biggest win</div><div class="big" style="font-size:96px;margin-top:160px">First fully<br>booked<br><span class="it" style="font-size:118px">month.</span></div><div style="font-size:30px;margin-top:40px;font-weight:600">September. You earned that one.</div></div>
+<div class="c" id="p4" style="background:linear-gradient(160deg,#0F3D2E,#1DB070)"><div class="bar"></div>
+ <div class="k">Your top habit</div><div class="big" style="font-size:96px;margin-top:160px">Monday<br>planning.</div><div class="big" style="font-size:150px;margin-top:40px">31</div><div style="font-size:44px;font-weight:700;margin-top:6px">weeks in a row.</div></div>
+<div class="c" id="p5" style="background:#0B0B0F"><div class="bar"></div>
+ <div class="k">Coming in 2027</div><div class="big" style="font-size:100px;margin-top:180px">Your next<br><span class="it" style="font-size:128px;color:#FF5C8A">chapter.</span></div>
+ <div style="position:absolute;left:48px;right:48px;bottom:90px;height:110px;border-radius:999px;background:#fff;color:#000;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px">Share your 2026 ↗</div></div>
+<script>
+const N=5;document.querySelectorAll('.bar').forEach(b=>{for(let i=0;i<N;i++){const x=document.createElement('i');b.append(x);}});
+window.show=function(k){document.querySelectorAll('.c').forEach(c=>c.style.display='none');const el=document.getElementById('p'+k);el.style.display='block';
+ const bars=el.querySelectorAll('.bar i');bars.forEach((b,i)=>b.className=i<k?'on':'');}
+show(0);
+</script></body></html>
