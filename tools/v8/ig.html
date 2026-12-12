@@ -1,0 +1,67 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+@font-face{font-family:Manrope;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow:hidden;height:100vh;background:#000}
+body{font-family:-apple-system,Arial,sans-serif;color:#fff;font-size:13px}
+#pg{position:absolute;left:0;top:0;width:100%;background:#000}
+.top{display:flex;justify-content:space-between;align-items:center;padding:56px 16px 10px;font-weight:700;font-size:20px}
+.hd{display:flex;align-items:center;gap:18px;padding:8px 16px}
+.av{width:86px;height:86px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#555,#999)}
+.av div{width:100%;height:100%;border-radius:50%;border:3px solid #000;background-size:cover;background-position:center}
+.nm{font-weight:700;font-size:15px}.bio{padding:4px 16px;line-height:1.45;font-size:13.5px}
+.bt{display:flex;gap:6px;padding:12px 16px}.bt span{flex:1;background:#262626;border-radius:8px;padding:8px;text-align:center;font-weight:600}
+.hi{display:flex;gap:14px;padding:6px 16px 14px}.hi div{text-align:center;font-size:11px}.hi i{display:block;width:62px;height:62px;border-radius:50%;border:1px solid #444;margin-bottom:5px;background-size:cover;background-position:center}
+.tabs{display:flex;border-top:1px solid #262626}.tabs span{flex:1;text-align:center;padding:10px;font-size:18px;opacity:.5}.tabs span:first-child{opacity:1;border-bottom:1px solid #fff}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.t{aspect-ratio:4/5;position:relative;overflow:hidden;background-size:cover;background-position:center}
+/* after tiles */
+.A .t{font-family:Manrope}
+.dk{background:#0E0F12}.cr{background:#EFE7DA;color:#14161A}
+.t .q{position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);font-weight:700;letter-spacing:-.04em;line-height:.98}
+.t .m{position:absolute;left:10px;top:9px;font-size:6.5px;letter-spacing:.25em;font-weight:700;opacity:.7}
+.t .ph{position:absolute;inset:0;background-size:cover;background-position:center}
+.t .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,0) 55%)}
+.t .bq{position:absolute;left:10px;right:10px;bottom:10px;font-weight:700;font-size:15px;letter-spacing:-.03em;line-height:1}
+.or{color:#F2B880}
+/* before tiles */
+.B .t{font-family:'Comic Sans MS',Arial;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:bold;padding:6px}
+</style></head><body>
+<div id="pg"></div>
+<script>
+const P=location.hash.slice(1)||'after';const pg=document.getElementById('pg');
+const tilesA=[
+ `<div class="t dk"><div class="m">NORTHLINE</div><div class="q" style="font-size:24px">Lead with <span class="or">clarity.</span></div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c1.jpg);background-position:55% center"></div><div class="sh"></div><div class="bq">The view<br>from 10 years out.</div></div>`,
+ `<div class="t cr"><div class="m">NOTE 04</div><div class="q" style="font-size:21px">Busy is not a strategy.</div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c4.jpg)"></div></div>`,
+ `<div class="t dk"><div class="m">FRAMEWORK</div><div class="q" style="font-size:44px;color:#F2B880">3</div><div class="bq" style="font-size:12px;color:#CFC8BC">questions before<br>every big decision</div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c2.jpg);background-position:30% center"></div><div class="sh"></div><div class="bq">Founder Focus.<br><span class="or">12 weeks.</span></div></div>`,
+ `<div class="t cr"><div class="m">NOTE 03</div><div class="q" style="font-size:20px">Calm is a skill. Train it.</div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c3.jpg)"></div><div class="sh"></div><div class="bq">Stage Ready.</div></div>`,
+ `<div class="t dk"><div class="m">NORTHLINE</div><div class="q" style="font-size:22px">Decide <span class="or">once.</span> Lead daily.</div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c1.jpg);background-position:20% 70%"></div></div>`,
+ `<div class="t dk"><div class="m">NOTE 02</div><div class="q" style="font-size:20px">Your calendar is your <span class="or">strategy.</span></div></div>`,
+ `<div class="t cr"><div class="m">FREE CALL</div><div class="q" style="font-size:20px">30 minutes. One clear plan.</div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c4.jpg);background-position:70% 30%"></div><div class="sh"></div><div class="bq">Write it down.</div></div>`,
+ `<div class="t dk"><div class="m">NOTE 01</div><div class="q" style="font-size:21px">Clarity beats <span class="or">effort.</span></div></div>`,
+ `<div class="t"><div class="ph" style="background-image:url(c2.jpg)"></div></div>`];
+const bc=[['#FF2D55','#FFE600','HAPPY MONDAY!!! ☀️',14],['#00C853','#fff','NEW BLOG POST!! link in bio',12],['#fff','#E040FB','"Believe in yourself" - unknown',12],['#2962FF','#FFEB3B','SALE 50% OFF!!!',18],['#FFAB00','#D50000','Did you know??',16],['#E0E0E0','#333','[repost]',14],['#7C4DFF','#76FF03','MINDSET MATTERS 💪💪',13],['#FF6D00','#fff','Webinar TONIGHT 7pm!!',13],['#00BCD4','#FF4081','Throwback 2019 🎉',13],['#000','#00E676','Testimonial!!!',14],['#F50057','#fff','Tag a friend 👇👇',14],['#FFF59D','#1A237E','Motivation Monday',13]];
+const imgsB=['c1.jpg','c3.jpg','c2.jpg'];
+function tileB(i){if(i%4==1){const im=imgsB[(i>>2)%3];return `<div class="t" style="background-image:url(${im});filter:saturate(2.4) hue-rotate(${i*40}deg) contrast(1.4) blur(.6px)"><span style="position:absolute;bottom:6px;left:0;right:0;color:#ff0;font-size:11px;text-shadow:1px 1px #000">${['#blessed','new pic!!','my office lol'][(i>>2)%3]}</span></div>`}const [b,c,t,s]=bc[i%bc.length];return `<div class="t" style="background:${b};color:${c};font-size:${s}px;border:${i%3==0?'4px dashed '+c:'0'}">${t}</div>`}
+const A=P=='after';
+pg.className=A?'A':'B';
+pg.innerHTML=`<div class="top"><span>${A?'northline.coaching':'coach_sarah_lifecoach_2'}</span><span>☰</span></div>
+<div class="hd"><div class="av"><div style="${A?'background:#0E0F12 url() center;display:flex':'background-image:url(c3.jpg);filter:saturate(2)'}">${A?'<svg viewBox="0 0 40 40" style="width:46px;margin:auto"><circle cx="20" cy="20" r="12" fill="none" stroke="#F2B880" stroke-width="2"/><line x1="20" y1="6" x2="20" y2="34" stroke="#F2B880" stroke-width="2"/></svg>':''}</div></div>
+<div><div class="nm">${A?'Northline · Leadership coaching':'Sarah ✨ Life Coach ✨ NLP ✨ Reiki'}</div><div style="opacity:.6;margin-top:3px">${A?'Coach':'Personal blog'}</div></div></div>
+<div class="bio">${A?'Coaching for founders who want to lead with clarity.<br>Free 30-min discovery call ↓':'💫 Helping YOU be your best self!! 💫<br>🙏 DM me for prices 🙏 Links below!!!<br>#coach #mindset #life #love #success'}</div>
+<div class="bt"><span>${A?'Book a call':'Follow'}</span><span>Message</span></div>
+<div class="hi">${A?['Programs','Notes','Clients','About'].map((x,i)=>`<div><i style="background-image:url(c${i+1}.jpg)"></i>${x}</div>`).join(''):['😀😀','SALE!!','me','random','2019'].map((x,i)=>`<div><i style="background:${['#f0f','#0f0','#ff0','#0ff','#f80'][i]}"></i>${x}</div>`).join('')}</div>
+<div class="tabs"><span>▦</span><span>▶</span><span>☺</span></div>
+<div class="g">${A?tilesA.join(''):Array.from({length:15},(_,i)=>tileB(i)).join('')}</div>`;
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3);
+window.maxScroll=()=>pg.offsetHeight-innerHeight;
+window.render=function(t,y){pg.style.transform=`translateY(${-y}px)`;if(!A)return;
+ document.querySelectorAll('.g .t').forEach((el,i)=>{const k=eo(cl((t-.15-.07*i)/.35));el.style.opacity=k;el.style.transform=`scale(${.9+.1*k})`});
+ document.querySelectorAll('.hd,.bio,.bt,.hi').forEach((el,i)=>{const k=eo(cl((t-.05*i)/.4));el.style.opacity=k})};
+render(0,0);
+</script></body></html>

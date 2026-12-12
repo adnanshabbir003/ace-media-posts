@@ -1,0 +1,86 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+@font-face{font-family:Manrope;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#0A0C10;overflow:hidden;height:100vh}
+body{font-family:Manrope;color:#F3EEE6;-webkit-font-smoothing:antialiased}
+#pg{position:absolute;left:0;top:0;width:100%}
+:root{--ac:#F2B880}.ac{color:var(--ac)}
+nav{position:fixed;z-index:9;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:28px 60px;font-size:14px}
+.lg{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700;letter-spacing:.24em}
+.lg i{width:22px;height:22px;border:1.5px solid #F2B880;border-radius:50%;position:relative}.lg i:after{content:'';position:absolute;left:50%;top:-1px;bottom:-1px;width:1.5px;background:#F2B880}
+.nl{display:flex;gap:40px;opacity:.85;font-weight:500}
+.bk{background:#F3EEE6;color:#0A0C10;padding:13px 24px;border-radius:999px;font-weight:700}
+.hero{position:relative;height:100vh;overflow:hidden}
+.hero .img{position:absolute;inset:0;background:url(c1.jpg) center 40%/cover;transform-origin:60% 50%}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,16,.9) 0%,rgba(10,12,16,.5) 40%,rgba(10,12,16,0) 70%),linear-gradient(0deg,rgba(10,12,16,.9),rgba(10,12,16,0) 35%)}
+.hc{position:absolute;z-index:2;left:60px;top:230px;width:720px}
+.k{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:var(--ac)}
+h1{font-size:104px;line-height:.96;margin-top:24px;font-weight:600;letter-spacing:-.045em}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:inline-block}
+.sub{font-size:19px;line-height:1.6;color:#CFC8BC;margin-top:28px;width:500px}
+.bts{display:flex;gap:16px;margin-top:40px}
+.b1{background:var(--ac);color:#0A0C10;padding:18px 32px;border-radius:999px;font-weight:700;font-size:16px}
+.b2{border:1px solid rgba(243,238,230,.55);padding:18px 30px;border-radius:999px;font-weight:600;font-size:16px}
+.proof{display:flex;align-items:center;gap:16px;margin-top:44px;font-size:14px;color:#BDB6AA}
+.proof b{color:#F3EEE6}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #23262D;border-bottom:1px solid #23262D}
+.stats div{padding:54px 48px;border-right:1px solid #23262D}.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:58px;font-weight:600;letter-spacing:-.04em}.stats span{font-size:15px;color:#A9A398}
+.prog{padding:130px 60px 110px}
+.prog h2{font-size:84px;line-height:1;font-weight:600;letter-spacing:-.045em;width:900px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:70px}
+.card{border-radius:20px;overflow:hidden;background:#14171D;border:1px solid #23262D}
+.card .im{height:300px;background-size:cover;background-position:center}
+.card .tx{padding:26px 28px}.card small{color:#F2B880;font-weight:700;letter-spacing:.2em;font-size:12px}
+.card b{display:block;font-size:26px;margin-top:10px;font-weight:600;letter-spacing:-.02em}.card span{font-size:15px;color:#A9A398;line-height:1.5;display:block;margin-top:8px}
+.cta{position:relative;height:640px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.cta .img{position:absolute;inset:-60px 0;background:url(c3.jpg) center/cover;filter:brightness(.55)}
+.cta .in{position:relative}.cta h2{font-size:88px;line-height:1;font-weight:600;letter-spacing:-.045em;margin-top:18px}
+.rv{opacity:0}
+@media (max-width:500px){
+ nav{padding:20px 20px}.nl{display:none}.lg{font-size:15px}.bk{padding:10px 16px;font-size:12px}
+ .hero .sh{background:linear-gradient(0deg,rgba(10,12,16,.96) 22%,rgba(10,12,16,.35) 62%,rgba(10,12,16,.25) 100%)}
+ .hc{left:22px;right:22px;top:auto;bottom:54px;width:auto}
+ h1{font-size:54px}.sub{width:auto;font-size:15px}.bts{gap:10px}.b1,.b2{padding:15px 20px;font-size:14px}.proof{margin-top:26px;font-size:12px}
+ .hero .img{background-position:48% center}
+ .stats{grid-template-columns:1fr}.stats div{padding:28px 22px;border-right:0;border-bottom:1px solid #23262D}.stats b{font-size:44px}
+ .prog{padding:80px 22px}.prog h2{font-size:46px;width:auto}.row{grid-template-columns:1fr;margin-top:40px}.card .im{height:220px}
+ .cta{height:520px;padding:0 22px}.cta h2{font-size:50px}
+}
+</style></head><body>
+<nav><div class="lg"><i></i>NORTHLINE</div><div class="nl"><span>Programs</span><span>Approach</span><span>Stories</span><span>About</span></div><div class="bk">Book a call</div></nav>
+<div id="pg">
+<section class="hero"><div class="img" id="hi"></div><div class="sh"></div>
+ <div class="hc"><div class="k rv" id="k1">Leadership coaching for founders</div>
+  <h1><span class="ln"><span id="l1">Lead with</span></span><span class="ln"><span id="l2"><span class="ac">clarity.</span></span></span></h1>
+  <div class="sub rv" id="s1">One-to-one coaching for founders who want to make bigger decisions with a calmer mind.</div>
+  <div class="bts rv" id="b1"><span class="b1">Book a discovery call →</span><span class="b2">See programs</span></div>
+  <div class="proof rv" id="p1"><span><b>Concept site</b> · built to book calls</span></div></div></section>
+<div class="stats"><div class="rv"><b>1:1</b><span>Private sessions, weekly</span></div><div class="rv"><b>12 wk</b><span>Focused programs</span></div><div class="rv"><b>30 min</b><span>Free discovery call</span></div></div>
+<section class="prog"><div class="k rv">Programs</div><h2 class="rv" style="margin-top:20px">Clear head. <span class="ac">Clear plan.</span> Clear results.</h2>
+ <div class="row" id="row">
+  <div class="card rv"><div class="im" style="background-image:url(c2.jpg)"></div><div class="tx"><small>01</small><b>Founder Focus</b><span>Twelve weeks to set direction and lead with confidence.</span></div></div>
+  <div class="card rv"><div class="im" style="background-image:url(c4.jpg)"></div><div class="tx"><small>02</small><b>Decision Lab</b><span>A thinking partner for your hardest calls.</span></div></div>
+  <div class="card rv"><div class="im" style="background-image:url(c3.jpg)"></div><div class="tx"><small>03</small><b>Stage Ready</b><span>Speak, pitch and present like you mean it.</span></div></div></div></section>
+<section class="cta"><div class="img" id="ci"></div><div class="in"><div class="k rv">Your next chapter</div><h2 class="rv">Let's talk <span class="ac">this week.</span></h2><div class="bts rv" style="justify-content:center"><span class="b1">Book a discovery call →</span></div></div></section>
+</div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3);const pg=document.getElementById('pg');
+window.maxScroll=()=>pg.offsetHeight-innerHeight;
+function topOf(el){let t=0,e=el;while(e&&e!==pg){t+=e.offsetTop;e=e.offsetParent;}return t;}
+window.render=function(t,y){
+ pg.style.transform=`translateY(${-y}px)`;
+ const nv=document.querySelector('nav');const nk=Math.min(1,y/80);nv.style.background=`rgba(10,12,16,${.85*nk})`;
+ document.getElementById('hi').style.transform=`scale(${1.16-.12*eo(cl(t/3.5))}) translateY(${y*.3}px)`;
+ [['l1',.05],['l2',.18]].forEach(([id,a])=>{document.getElementById(id).style.transform=`translateY(${(1-eo(cl((t-a)/.55)))*112}%)`;});
+ const vh=innerHeight;
+ document.querySelectorAll('.rv').forEach(el=>{const hero=el.closest('.hero');const d={k1:0,s1:.1,b1:.22,p1:.34}[el.id]||0;const k=hero?eo(cl((t-.35-d)/.5)):eo(cl((y+vh-topOf(el)-40)/260));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*36}px)`;});
+ const ci=document.getElementById('ci');ci.style.transform=`translateY(${(y+vh/2-topOf(ci.parentElement))*-.12}px)`;
+};
+const P=location.hash?JSON.parse(decodeURIComponent(location.hash.slice(1))):null;
+if(P){document.querySelector('.lg').lastChild.textContent=P.brand;document.getElementById('k1').textContent=P.kicker;
+document.getElementById('l1').textContent=P.l1;document.querySelector('#l2 .ac').textContent=P.l2;document.getElementById('s1').textContent=P.sub;
+document.querySelector('#hi').style.backgroundImage=`url(${P.img})`;if(P.pos)document.querySelector('#hi').style.backgroundPosition=P.pos;
+document.documentElement.style.setProperty('--ac',P.ac);document.querySelectorAll('.b1')[0].textContent=P.cta;}
+render(0,0);
+</script></body></html>
