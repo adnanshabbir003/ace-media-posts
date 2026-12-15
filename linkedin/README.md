@@ -1,5 +1,7 @@
 # Ace Media — LinkedIn playbook
 
+**Read `STRATEGY.md` first (Dec 15): rotate 7 visual systems, never the same look twice in a row, at least 3 of 5 posts with real imagery, plus the distribution checklist.**
+
 ## Strategy (decided Dec 10 2026)
 - **Company page only.** The owner decided (Dec 10) that we work only on the Ace Media page, never his personal profile.
   - 5 posts a week, Monday to Friday, 6:00 PM PKT (8 AM US Eastern / 1 PM UK), weekends off. Scheduled through Buffer after the owner approves.
