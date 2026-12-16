@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2);font-weight:200 800}
+@font-face{font-family:J;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,'Noto Color Emoji';color:#fff;-webkit-font-smoothing:antialiased;background:#0B0D24}
+#wp{position:absolute;inset:-80px;background:radial-gradient(45% 35% at 25% 25%,#7B5CFF,transparent 70%),radial-gradient(50% 40% at 80% 60%,#22D3EE,transparent 70%),radial-gradient(60% 50% at 40% 95%,#3F5AFF,transparent 70%),#0B0D24;filter:saturate(1.1)}
+#sb{position:absolute;left:70px;right:70px;top:40px;display:flex;justify-content:space-between;font-size:34px;font-weight:600}
+#date{position:absolute;left:0;right:0;top:190px;text-align:center;font-size:44px;font-weight:600;opacity:.9}
+#clock{position:absolute;left:0;right:0;top:230px;text-align:center;font-size:300px;font-weight:700;letter-spacing:-.04em;line-height:1;font-family:M}
+#pov{position:absolute;left:80px;right:80px;top:780px;text-align:center;font-family:M;font-size:64px;font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.n{position:absolute;left:50px;right:50px;border-radius:44px;background:rgba(245,245,250,.22);backdrop-filter:blur(30px);border:1px solid rgba(255,255,255,.22);padding:30px 34px;display:flex;gap:26px;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.ic{width:84px;height:84px;border-radius:20px;flex:none;display:flex;align-items:center;justify-content:center;font-size:44px}
+.tx{flex:1;min-width:0}.ap{display:flex;justify-content:space-between;font-size:26px;opacity:.85;font-weight:600}.bd{font-size:34px;font-weight:600;margin-top:6px;line-height:1.25}
+#msg{position:absolute;left:0;right:0;top:1480px;text-align:center;font-family:M;font-size:58px;font-weight:700;letter-spacing:-.04em;line-height:1.1;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;mix-blend-mode:difference;opacity:0;z-index:101}
+#end{position:absolute;inset:0;background:#F4F5F9;color:#0B0D24;opacity:0;z-index:100}
+.wd{position:absolute;border-radius:48px;background:#fff;box-shadow:0 30px 80px rgba(20,30,80,.12)}
+#grain{position:absolute;inset:0;pointer-events:none;opacity:.1;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style></head><body><div id="wp"></div>
+<div id="sb"><span>8:30</span><span>●●● ◉ ▮</span></div>
+<div id="date">Friday, 8 January</div><div id="clock">8:30</div>
+<div id="pov">POV: it's January 2027<br>and your brand finally works.</div>
+<div id="ns"></div>
+<div id="msg">Fix the brand once.<br><span style="color:#D4FF3A">Let it work all year.</span></div>
+<div id="end">
+ <img src="logo_dark.png" style="position:absolute;left:70px;top:250px;height:36px">
+ <div style="position:absolute;right:70px;top:258px;font-family:J;font-size:22px;letter-spacing:.14em;color:#3F5AFF">PLAN 2027</div>
+ <div id="e1" style="position:absolute;left:66px;top:340px;font-family:M;font-size:170px;font-weight:800;letter-spacing:-.07em;line-height:.9">Start 2027<br><span style="color:#3F5AFF">booked.</span></div>
+ <div id="e2" class="wd" style="left:70px;top:740px;width:460px;height:460px;padding:44px;background:#0B0D24;color:#fff"><div style="font-family:J;font-size:22px;color:#D4FF3A;letter-spacing:.1em">WEBSITE</div><div style="font-family:M;font-size:52px;font-weight:700;letter-spacing:-.03em;margin-top:20px;line-height:1.05">Built to book calls.</div></div>
+ <div id="e3" class="wd" style="left:550px;top:740px;width:460px;height:220px;padding:36px"><div style="font-family:J;font-size:22px;color:#3F5AFF;letter-spacing:.1em">VIDEO</div><div style="font-family:M;font-size:42px;font-weight:700;letter-spacing:-.03em;margin-top:12px">Reels people finish.</div></div>
+ <div id="e4" class="wd" style="left:550px;top:980px;width:460px;height:220px;padding:36px;background:#D4FF3A"><div style="font-family:J;font-size:22px;letter-spacing:.1em">SOCIAL</div><div style="font-family:M;font-size:42px;font-weight:700;letter-spacing:-.03em;margin-top:12px">A feed that sells.</div></div>
+ <div id="e5" style="position:absolute;left:70px;top:1270px;background:#0B0D24;color:#D4FF3A;font-family:M;font-size:38px;font-weight:700;padding:24px 44px;border-radius:999px">info@acemmagency.com</div>
+ <div id="e6" style="position:absolute;left:70px;top:1380px;font-family:M;font-size:32px;font-weight:600">Comment <span style="background:#3F5AFF;color:#fff;padding:2px 12px;border-radius:6px">AUDIT</span> to plan yours</div>
+</div>
+<div id="flash"></div><div id="grain"></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,L=(a,b,k)=>a+(b-a)*k,$=id=>document.getElementById(id);
+const N=[['#FF3B30','📅','Calendar','now','Discovery call booked · Tue 10:00'],['#34C759','💬','Messages','now','“Saw your reel. Do you have space this month?”'],['#3F5AFF','🌐','Website','2m ago','New inquiry from your contact page'],['#C13584','❤️','Social','5m ago','Your carousel was saved by someone new'],['#0A84FF','✉️','Mail','9m ago','Re: proposal — “Let’s start Monday.”'],['#FF3B30','📅','Calendar','12m ago','Discovery call booked · Thu 15:30']];
+const D=5.06,BT=60/112.35,AT=N.map((_,i)=>D+i*BT*2),SQ=11.45,END=13.05;
+N.forEach((n,i)=>{const d=document.createElement('div');d.className='n';d.innerHTML=`<div class=ic style="background:${n[0]}">${n[1]}</div><div class=tx><div class=ap><span>${n[2]}</span><span>${n[3]}</span></div><div class=bd>${n[4]}</div></div>`;$('ns').append(d)});
+window.render=function(t){
+ $('pov').style.opacity=t<D?eo(cl((t-.3)/.5)):1-cl((t-D)/.2);$('pov').style.transform=`translateY(${(1-eo(cl((t-.3)/.5)))*30}px)`;
+ const els=[...document.querySelectorAll('.n')];
+ const sq=eio(cl((t-SQ)/.5));
+ els.forEach((el,i)=>{const k=eo(cl((t-AT[i])/.3));const newer=AT.filter((a,j)=>j>i&&t>=a).length;
+  const y=L(560,560+newer*175,1)*1;const yS=L(y,700+Math.min(newer,3)*26,sq);
+  el.style.top=yS+'px';el.style.opacity=t<AT[i]?0:k*(sq>0?(newer>2?1-sq:1):1);
+  el.style.transform=`translateY(${(1-k)*-80}px) scale(${L(.9,1,k)*L(1,1-Math.min(newer,3)*.04,sq)})`;el.style.zIndex=10+i});
+ $('clock').style.transform=`scale(${1+(t<D?.02*Math.sin(t*2):0)})`;
+ $('msg').style.opacity=eo(cl((t-SQ-.3)/.4));
+ const pb=AT.filter(a=>t>=a).pop();$('wp').style.transform=`scale(${1.02+(pb!=null?Math.exp(-(t-pb)*10)*.03:0)})`;
+ const fl=(t>=D&&t<D+2/30)||(t>=END&&t<END+2/30);$('flash').style.opacity=fl?1:0;
+ const e=$('end');e.style.opacity=t>=END?1:0;['e1','e2','e3','e4','e5','e6'].forEach((id,i)=>{const k=eo(cl((t-END-.08-i*.1)/.4));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*50}px)`});
+};render(0);
+</script></body></html>

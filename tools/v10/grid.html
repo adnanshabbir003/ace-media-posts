@@ -1,0 +1,78 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2);font-weight:200 800}
+@font-face{font-family:J;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#E9EDE4;font-family:M;-webkit-font-smoothing:antialiased}
+#bg{position:absolute;inset:0;background:radial-gradient(55% 35% at 15% 15%,rgba(143,168,120,.45),transparent),radial-gradient(50% 35% at 90% 85%,rgba(246,214,90,.4),transparent),#E9EDE4}
+#ph{position:absolute;left:150px;top:300px;width:780px;height:1500px;border-radius:96px;border:18px solid #141512;background:#fff;overflow:hidden;box-shadow:0 70px 140px rgba(40,50,30,.35);transform-origin:50% 40%}
+#sc{position:absolute;left:0;top:0;width:744px}
+.hd{display:flex;align-items:center;gap:30px;padding:90px 34px 20px}
+.av{width:150px;height:150px;border-radius:50%;flex:none;background-size:cover;background-position:center}
+.nm{font-size:30px;font-weight:700;color:#111}.ct{display:flex;gap:30px;margin-top:10px;font-size:22px;color:#555}
+.bio{padding:6px 34px 0;font-size:25px;line-height:1.4;color:#222;height:120px}
+.bts{display:flex;gap:10px;padding:18px 34px}.bts div{flex:1;text-align:center;padding:16px;border-radius:14px;font-size:24px;font-weight:700}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:20px;perspective:1600px}
+.t{position:relative;aspect-ratio:4/5;transform-style:preserve-3d}
+.f,.b{position:absolute;inset:0;backface-visibility:hidden;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.b{transform:rotateY(180deg)}
+.bad{font-family:'Comic Relief',Arial;font-weight:bold;padding:10px}
+.good{font-family:M;padding:22px;text-align:left;align-items:flex-end;justify-content:flex-start}
+.good .q{font-size:30px;font-weight:700;letter-spacing:-.04em;line-height:1.02}
+.good .m{position:absolute;left:20px;top:18px;font-family:J;font-size:11px;letter-spacing:.2em;opacity:.7}
+#hook{position:absolute;left:0;right:0;top:90px;text-align:center;font-size:84px;font-weight:800;letter-spacing:-.055em;line-height:.95;color:#141512}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:inline-block}
+#cnt{position:absolute;right:70px;top:240px;font-family:J;font-size:24px;letter-spacing:.1em;color:#141512;background:#F6D65A;padding:10px 18px;border-radius:10px;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;mix-blend-mode:difference;opacity:0}
+#end{position:absolute;inset:0;background:#141512;opacity:0;color:#F3F1E8}
+#grain{position:absolute;inset:0;pointer-events:none;opacity:.1;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style></head><body><div id="bg"></div>
+<div id="hook"><span class="ln"><span id="k1">Your grid is your</span></span><span class="ln"><span id="k2">homepage now.</span></span></div>
+<div id="cnt">00 / 12 TILES</div>
+<div id="ph"><div id="sc">
+ <div class="hd"><div class="av" id="av"></div><div><div class="nm" id="nm">nutrition_with_jess_xoxo_</div><div class="ct" id="ctg"><span>Coach</span></div></div></div>
+ <div class="bio" id="bio">🍋✨ eat clean live green ✨🍋<br>DM me 4 meal plans!!! 💪💯 #healthy #vegan #keto #gym #life</div>
+ <div class="bts" id="bts"><div style="background:#EFEFEF;color:#111">Follow</div><div style="background:#EFEFEF;color:#111">Message</div></div>
+ <div class="g" id="g"></div></div></div>
+<div id="end">
+ <img src="logo.png" style="position:absolute;left:70px;top:250px;height:36px">
+ <div style="position:absolute;right:70px;top:258px;font-family:J;font-size:22px;letter-spacing:.14em;color:#B7C9A4">CONCEPT · INSTAGRAM GLOW-UP</div>
+ <div id="e1" style="position:absolute;left:66px;top:350px;font-size:150px;font-weight:300;letter-spacing:-.06em;line-height:.95">Same account.<br><b style="font-weight:800;color:#D4FF3A">New brand.</b></div>
+ <div id="e2" style="position:absolute;left:70px;top:720px;width:940px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px"></div>
+ <div id="e3" style="position:absolute;left:70px;top:1420px;background:#D4FF3A;color:#141512;font-size:38px;font-weight:700;padding:24px 44px;border-radius:999px">info@acemmagency.com</div>
+ <div id="e4" style="position:absolute;left:70px;top:1530px;font-size:32px;font-weight:600">Comment <span style="background:#3F5AFF;color:#fff;padding:2px 12px;border-radius:6px">AUDIT</span> for a free feed review</div>
+</div>
+<div id="flash"></div><div id="grain"></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,L=(a,b,k)=>a+(b-a)*k,$=id=>document.getElementById(id);
+const BAD=[['#FF2D9B','#FFF000','WHAT I EAT<br>IN A DAY 😱',22],['img:hue-rotate(80deg) saturate(2.5)'],['#00E5FF','#FF0000','MONDAY<br>MOTIVATION 💯',20],['#7CFC00','#8B00FF','DETOX TEA<br>50% OFF!!!',20],['#fff','#FF69B4','“eat clean,<br>live green”<br>- me 💚',18],['img:contrast(1.6) saturate(2)'],['#FFA500','#0000FF','POLL:<br>pizza or salad??',18],['#000','#FFF000','NEW YEAR<br>NEW ME!!!',22],['img:sepia(1) saturate(3)'],['#FF0000','#FFFFFF','LINK IN BIO<br>👆👆👆',20],['#8B00FF','#00FF00','30 DAY<br>CHALLENGE',22],['#FFF000','#FF2D9B','me @ the gym<br>lol 😂',20]];
+const GOOD=[['#E9EDE4','#141512','<div class=m>JESS PARK · NUTRITION</div><div class=q>Eat for energy, not for rules.</div>'],['img:50% 50%'],['#8FA878','#141512','<div class=m>NOTE 01</div><div class=q>Protein at breakfast. Every day.</div>'],['#141512','#F3F1E8','<div class=m>FREE GUIDE</div><div class=q>The 10-minute lunch plan.</div>'],['#141512','#F6D65A','<div class=m>RECIPE</div><div class=q>3 lunches, 1 shopping list.</div>'],['#F6D65A','#141512','<div class=m>MYTH</div><div class=q>Carbs are not the enemy.</div>'],['#F3F1E8','#141512','<div class=m>NOTE 02</div><div class=q>Hydrate before you snack.</div>'],['img:78% 8%'],['#8FA878','#141512','<div class=m>CLIENT WEEK</div><div class=q>Shop once. Eat well all week.</div>'],['#141512','#D4FF3A','<div class=m>1:1 COACHING</div><div class=q>Book a free call →</div>'],['#E9EDE4','#141512','<div class=m>NOTE 03</div><div class=q>Plan the plate, not the diet.</div>'],['#F6D65A','#141512','<div class=m>REAL TALK</div><div class=q>You don\'t need a detox.</div>']];
+const g=$('g');BAD.forEach((b,i)=>{const t=document.createElement('div');t.className='t';const gd=GOOD[i];
+ const front=b[0].startsWith('img')?`<div class="f" style="background:url(food.jpg) ${30+i*7}% ${20+i*5}%/240%;filter:${b[0].slice(4)}"><span style="position:absolute;bottom:8px;left:8px;font:bold 16px Arial;color:#ff0;text-shadow:1px 1px #000">#blessed 🙏</span></div>`:`<div class="f bad" style="background:${b[0]};color:${b[1]};font-size:${b[3]}px">${b[2]}</div>`;
+ const back=gd[0].startsWith('img')?`<div class="b" style="background:url(food.jpg) ${gd[0].slice(4)}/200%"></div>`:`<div class="b good" style="background:${gd[0]};color:${gd[1]}">${gd[2]}</div>`;
+ t.innerHTML=front+back;g.append(t)});
+const e2=$('e2');GOOD.slice(0,8).forEach(gd=>{const d=document.createElement('div');d.style.cssText='aspect-ratio:4/5;border-radius:10px;overflow:hidden;position:relative';d.innerHTML=gd[0].startsWith('img')?`<div style="position:absolute;inset:0;background:url(food.jpg) ${gd[0].slice(4)}/200%"></div>`:`<div class="good" style="position:absolute;inset:0;display:flex;background:${gd[0]};color:${gd[1]};padding:16px">${gd[2].replace('class=q','class=q style="font-size:24px"')}</div>`;e2.append(d)});
+const D=5.02,BT=60/99.38,FL=Array.from({length:12},(_,i)=>D+i*BT/2),HEAD=D+12*BT/2+.1,PULL=12.2,END=14.61;
+window.render=function(t){
+ [['k1',.1],['k2',.7]].forEach(([id,a])=>$(id).style.transform=`translateY(${(1-eo(cl((t-a)/.35)))*110}%)`);
+ const hk=1-cl((t-D)/.3);$('hook').style.opacity=t<D?1:(t<PULL?0:0);
+ document.querySelectorAll('.t').forEach((el,i)=>{const k=eio(cl((t-FL[i])/.35));el.style.transform=`rotateY(${180*k}deg) scale(${1+.08*Math.sin(Math.PI*k)})`});
+ const n=FL.filter(f=>t>=f).length;const c=$('cnt');c.style.opacity=t>=D&&t<PULL?1:0;c.textContent=String(n).padStart(2,'0')+' / 12 TILES';
+ // header glow-up
+ const hkk=eo(cl((t-HEAD)/.4));
+ $('av').style.background=hkk>.5?'#8FA878 url(food.jpg) 50% 50%/250%':'url(food.jpg) 30% 40%/300%';$('av').style.filter=hkk>.5?'none':'saturate(2.5) hue-rotate(60deg)';
+ $('nm').textContent=hkk>.5?'jesspark.nutrition':'nutrition_with_jess_xoxo_';
+ $('ctg').innerHTML=hkk>.5?'<span>Nutrition coach · Online</span>':'<span>Coach</span>';
+ $('bio').innerHTML=hkk>.5?'Simple nutrition for busy women.<br>No rules, no detox teas. Free call ↓':'🍋✨ eat clean live green ✨🍋<br>DM me 4 meal plans!!! 💪💯 #healthy #vegan #keto #gym #life';
+ const bts=$('bts').children;bts[0].textContent=hkk>.5?'Book a free call':'Follow';bts[0].style.background=hkk>.5?'#141512':'#EFEFEF';bts[0].style.color=hkk>.5?'#D4FF3A':'#111';
+ ['bio','nm','bts'].forEach(id=>$(id).style.opacity=t>=HEAD&&t<HEAD+.4?Math.abs(Math.cos((t-HEAD)/.4*Math.PI)):1);
+ // camera
+ const zin=t<D?L(1,1.06,t/D):1;const pu=eio(cl((t-PULL)/.8));
+ $('ph').style.transform=`scale(${zin*L(1,.86,pu)}) rotate(${L(0,-4,pu)}deg) translateY(${L(0,40,pu)}px)`;
+ $('sc').style.transform=`translateY(${-L(0,120,eio(cl((t-HEAD-.6)/1.5)))}px)`;
+ const pb=FL.filter(f=>t>=f).pop();$('ph').style.marginTop=(pb!=null&&t<HEAD?-Math.exp(-(t-pb)*14)*10:0)+'px';
+ const fl=(t>=D&&t<D+2/30)||(t>=HEAD&&t<HEAD+2/30)||(t>=END&&t<END+2/30);$('flash').style.opacity=fl?1:0;
+ const e=$('end');e.style.opacity=t>=END?1:0;['e1','e2','e3','e4'].forEach((id,i)=>{const k=eo(cl((t-END-.08-i*.12)/.4));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*50}px)`});
+ if(t>=PULL&&t<END){$('hook').style.opacity=eo(cl((t-PULL-.3)/.4));$('k1').textContent='Same account.';$('k2').innerHTML='<span style="font-weight:300">New brand.</span>';$('k1').style.transform=$('k2').style.transform='none'}
+ else if(t<D){$('k1').textContent='Your grid is your';$('k2').textContent='homepage now.'}
+};render(0);
+</script></body></html>
