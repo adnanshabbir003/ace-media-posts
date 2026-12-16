@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2);font-weight:200 800}
+@font-face{font-family:J;src:url(file:///home/claude/ace-media-posts/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#EDE6DC;font-family:M;color:#111;-webkit-font-smoothing:antialiased}
+.r{position:absolute;opacity:0}
+.bg{position:absolute;inset:0;background:radial-gradient(55% 35% at 10% 90%,rgba(255,74,28,.28),transparent),radial-gradient(50% 35% at 95% 15%,rgba(63,90,255,.3),transparent)}
+.ph{position:absolute;border:12px solid #111;border-radius:56px;overflow:hidden;box-shadow:0 40px 90px rgba(40,30,20,.3)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+#grain{position:absolute;inset:0;opacity:.1;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style></head><body><div class=bg></div>
+<img class=r id=e0 src=logo_dark.png style="left:50%;top:320px;height:52px;margin-left:-118px">
+<div class=r id=e1 style="left:0;right:0;top:420px;text-align:center;font-family:J;font-size:26px;letter-spacing:.2em;color:#3F5AFF">CONCEPT · FITNESS COACH SITE</div>
+<div class=r id=e2 style="left:0;right:0;top:490px;text-align:center;font:800 150px/1.0 M;letter-spacing:-.06em">Loud isn’t<br><span style="font-weight:300;color:#3F5AFF">booked.</span></div>
+<div class="r ph" id=e3 style="left:170px;top:900px;width:270px;height:480px;transform:rotate(-7deg)"><img src=before.jpg></div>
+<div class="r ph" id=e4 style="left:520px;top:850px;width:300px;height:530px;transform:rotate(4deg)"><img src=after.jpg></div>
+<div class=r id=e5 style="left:50%;top:1440px;transform:translateX(-50%);background:#111;color:#D4FF3A;font-weight:700;font-size:40px;padding:24px 48px;border-radius:999px;white-space:nowrap">info@acemmagency.com</div>
+<div class=r id=e6 style="left:0;right:0;top:1565px;text-align:center;font-size:32px;font-weight:600">Comment <span style="background:#3F5AFF;color:#fff;padding:2px 12px;border-radius:6px">AUDIT</span> for a free review</div>
+<div id=grain></div>
+<script>const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3);
+window.render=t=>{[['e0',0],['e1',.08],['e2',.14],['e3',.3],['e4',.4],['e5',.5],['e6',.6]].forEach(([id,a])=>{const e=document.getElementById(id);const k=eo(cl((t-a)/.45));e.style.opacity=k;e.style.translate=`0 ${(1-k)*50+(id=='e3'||id=='e4'?Math.sin(t*1.6+(id=='e4'?1:0))*6:0)}px`})};render(0)</script></body></html>
